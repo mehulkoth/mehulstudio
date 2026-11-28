@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mehulstudio — Senior Web Designer, UI/UX & WordPress Specialist</title>
+  <meta name="description" content="Official portfolio of mehulstudio by Mehul Kothari. Senior Web Designer, UI/UX Specialist, and WordPress Developer with 8+ years crafting intuitive digital interfaces and high-converting websites.">
+  <meta name="keywords" content="mehulstudio, Mehul Kothari, Web Designer, UI/UX Designer, WordPress Developer, jQuery, Frontend Developer, Elementor, Figma, Web Development Studio">
+  <meta name="author" content="mehulstudio | Mehul Kothari">
+
+  <!-- Open Graph / Meta for Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="mehulstudio — Web Design, UI/UX & WordPress Specialist">
+  <meta property="og:description" content="Explore selected works, design case studies, and web development expertise by mehulstudio (Mehul Kothari).">
+  <meta property="og:image" content="assets/images/avatar.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Ambient Light Glow Elements -->
+  <div class="ambient-glow ambient-glow-1"></div>
+  <div class="ambient-glow ambient-glow-2"></div>
+  <div class="ambient-glow ambient-glow-3"></div>
+
+  <!-- ==========================================================================
+       Header / Navigation Bar
+       ========================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrapper">
+      <!-- Brand Logo -->
+      <a href="#hero" class="brand-logo" id="brand-logo">
+        <div class="brand-badge">MS</div>
+        <span>mehulstudio<span style="color: var(--accent-secondary);">.</span></span>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about" class="nav-link" id="nav-link-about">About</a></li>
+        <li><a href="#services" class="nav-link" id="nav-link-services">Services</a></li>
+        <li><a href="#skills" class="nav-link" id="nav-link-skills">Skills & Stack</a></li>
+        <li><a href="#portfolio" class="nav-link" id="nav-link-portfolio">Portfolio</a></li>
+        <li><a href="#process" class="nav-link" id="nav-link-process">Process</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-link-contact">Contact</a></li>
+      </ul>
+
+      <!-- Nav Actions (Theme Toggle & CTA) -->
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Theme">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm" id="nav-cta-btn">Let's Talk</a>
+
+        <!-- Mobile Menu Hamburger -->
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       Main Content
+       ========================================================================== -->
+  <main>
+
+    <!-- Hero Section -->
+    <section class="section hero-section" id="hero">
+      <div class="container hero-grid">
+        <!-- Hero Text & CTA -->
+        <div class="hero-content">
+          <div class="hero-availability">
+            <span class="status-dot"></span>
+            Available for Freelance Projects & Full-time Roles
+          </div>
+
+          <h1 class="hero-title">
+            Crafting Digital Ideas Into <span class="gradient-text">Pixel-Perfect</span> Experiences.
+          </h1>
+
+          <div style="font-size: 1.4rem; margin-bottom: 20px; font-weight: 600;">
+            I am a <span class="typing-container" id="typing-text">Web Designer</span>
+          </div>
+
+          <p class="hero-description">
+            Hello! I'm <strong>Mehul Kothari</strong>, founder and creative lead at <strong>mehulstudio</strong>. With over 8+ years of dedicated design and development experience, I bridge the gap between creative visual artistry and robust web technologies like WordPress, jQuery, and clean semantic frontends.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#portfolio" class="btn btn-primary" id="hero-view-works-btn">
+              <span>Explore My Works</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary" id="hero-contact-btn">
+              <span>Start a Project</span>
+            </a>
+          </div>
+
+          <!-- Quick Metrics Bar -->
+          <div class="hero-stats-row">
+            <div class="stat-item">
+              <span class="stat-number">8+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">150+</span>
+              <span class="stat-label">Projects Delivered</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">99%</span>
+              <span class="stat-label">Client Satisfaction</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Profile Card -->
+        <div class="hero-visual">
+          <div class="hero-card-main">
+            <div class="hero-img-wrapper">
+              <img src="assets/images/avatar.jpg" alt="Mehul Kothari — Senior Web Designer" class="hero-img" id="hero-avatar-img">
+            </div>
+
+            <!-- Floating Badge 1: UI/UX & Figma -->
+            <div class="floating-badge floating-badge-1">
+              <div class="badge-icon icon-figma">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 2h4a4 4 0 0 1 4 4 4 4 0 0 1-4 4H8V2zm0 8h4a4 4 0 0 1 4 4 4 4 0 0 1-4 4H8v-8zm-4 4a4 4 0 0 1 4-4v8a4 4 0 0 1-4-4zm4-12a4 4 0 0 0-4 4 4 4 0 0 0 4 4V2zm0 16a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="badge-text-title">UI/UX Craftsmanship</div>
+                <div class="badge-text-sub">Figma • Wireframes • Systems</div>
+              </div>
+            </div>
+
+            <!-- Floating Badge 2: WordPress & Frontend -->
+            <div class="floating-badge floating-badge-2">
+              <div class="badge-icon icon-wp">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C6.486 2 2 6.486 2 12c0 4.156 2.534 7.72 6.134 9.22L4.62 11.23a9.98 9.98 0 0 1 7.38-7.23V2zm0 20c-1.408 0-2.738-.293-3.951-.818l4.49-13.02 4.473 12.98A9.917 9.917 0 0 1 12 22zm6.866-2.78A9.972 9.972 0 0 0 22 12c0-2.617-1.01-4.996-2.666-6.77L16.27 19.22h2.596z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="badge-text-title">WordPress Expert</div>
+                <div class="badge-text-sub">Custom Themes & jQuery</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trusted Tech Marquee -->
+    <section class="ticker-section" aria-label="Technologies Marquee">
+      <div class="ticker-track">
+        <div class="ticker-item"><span>🎨 Figma Prototyping</span></div>
+        <div class="ticker-item"><span>⚡ Modern HTML5 & CSS3</span></div>
+        <div class="ticker-item"><span>💻 Custom WordPress</span></div>
+        <div class="ticker-item"><span>🪄 jQuery & Micro-Interactions</span></div>
+        <div class="ticker-item"><span>🛒 WooCommerce Architecture</span></div>
+        <div class="ticker-item"><span>📱 Mobile-First Responsive</span></div>
+        <div class="ticker-item"><span>🧩 Elementor & Gutenberg</span></div>
+        <div class="ticker-item"><span>🔍 SEO & Page Speed 95+</span></div>
+        <!-- Duplicated for smooth infinite loop -->
+        <div class="ticker-item"><span>🎨 Figma Prototyping</span></div>
+        <div class="ticker-item"><span>⚡ Modern HTML5 & CSS3</span></div>
+        <div class="ticker-item"><span>💻 Custom WordPress</span></div>
+        <div class="ticker-item"><span>🪄 jQuery & Micro-Interactions</span></div>
+        <div class="ticker-item"><span>🛒 WooCommerce Architecture</span></div>
+        <div class="ticker-item"><span>📱 Mobile-First Responsive</span></div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         About Me Section
+         ========================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge-tag">Get To Know Me</span>
+          <h2 class="section-title">Designing With Purpose, <br><span class="gradient-text">Coding With Precision</span></h2>
+          <p class="section-subtitle">
+            I help businesses, agencies, and entrepreneurs transform ideas into clean, functional, and visually striking websites that convert visitors into loyal customers.
+          </p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px;">
+          <div class="service-card">
+            <h3 style="font-size: 1.5rem; margin-bottom: 16px; font-family: var(--font-heading);">About mehulstudio</h3>
+            <p style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 16px;">
+              I’m <strong>Mehul Kothari</strong>, founder of <strong>mehulstudio</strong> — a modern digital design & frontend development practice. Over my career, I’ve mastered the synergy between human-centered UI design and real-world frontend implementation.
+            </p>
+            <p style="color: var(--text-secondary); line-height: 1.8;">
+              Whether starting from a blank Figma canvas or upgrading an existing WordPress infrastructure, our goal is always the same: make it intuitive, make it fast, and make it look breathtaking.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3 style="font-size: 1.5rem; margin-bottom: 16px; font-family: var(--font-heading);">My Core Philosophy</h3>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 14px; color: var(--text-secondary);">
+              <li style="display: flex; gap: 10px; align-items: flex-start;">
+                <span style="color: var(--accent-secondary); font-weight: 700;">✦</span>
+                <span><strong>User-First Design:</strong> Prioritizing effortless navigation, legible typography, and intuitive user journeys.</span>
+              </li>
+              <li style="display: flex; gap: 10px; align-items: flex-start;">
+                <span style="color: var(--accent-primary); font-weight: 700;">✦</span>
+                <span><strong>Clean Semantic Code:</strong> Zero bloated scripts. Clean HTML5, SCSS, and modular jQuery/JS for fast load times.</span>
+              </li>
+              <li style="display: flex; gap: 10px; align-items: flex-start;">
+                <span style="color: var(--accent-purple); font-weight: 700;">✦</span>
+                <span><strong>Business-Driven Results:</strong> Ensuring the website looks stunning while actively increasing inquiries and conversions.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Services Section
+         ========================================================================== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge-tag">What I Offer</span>
+          <h2 class="section-title">Specialized Services Tailored <br>To <span class="gradient-text">Elevate Your Brand</span></h2>
+          <p class="section-subtitle">
+            From initial wireframes and interactive prototypes to fully functional WordPress themes and custom frontend code.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1: UI/UX Design -->
+          <div class="service-card">
+            <div class="service-icon-box">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3 class="service-title">UI/UX Design</h3>
+            <p class="service-description">
+              Creating user-centered digital interfaces with wireframing, interactive prototyping, user journey mapping, and unified design systems in Figma and Adobe XD.
+            </p>
+            <ul class="service-tags">
+              <li class="service-tag">Figma</li>
+              <li class="service-tag">Wireframing</li>
+              <li class="service-tag">Prototypes</li>
+              <li class="service-tag">Design Systems</li>
+            </ul>
+          </div>
+
+          <!-- Service 2: Web Design & Frontend -->
+          <div class="service-card">
+            <div class="service-icon-box">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 class="service-title">Web Design & Frontend</h3>
+            <p class="service-description">
+              Developing pixel-perfect, responsive layouts with HTML5, modern CSS3 (Flexbox/Grid), and smooth interactive behaviors powered by jQuery and modern JavaScript.
+            </p>
+            <ul class="service-tags">
+              <li class="service-tag">HTML5 / CSS3</li>
+              <li class="service-tag">jQuery</li>
+              <li class="service-tag">Responsive</li>
+              <li class="service-tag">Animations</li>
+            </ul>
+          </div>
+
+          <!-- Service 3: WordPress & WooCommerce -->
+          <div class="service-card">
+            <div class="service-icon-box">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <h3 class="service-title">WordPress & WooCommerce</h3>
+            <p class="service-description">
+              Custom WordPress theme development, bespoke Gutenberg blocks, Elementor Pro layouts, and high-converting WooCommerce storefronts built for scale and speed.
+            </p>
+            <ul class="service-tags">
+              <li class="service-tag">Custom Themes</li>
+              <li class="service-tag">WooCommerce</li>
+              <li class="service-tag">Elementor Pro</li>
+              <li class="service-tag">ACF Blocks</li>
+            </ul>
+          </div>
+
+          <!-- Service 4: Figma to Code & Optimization -->
+          <div class="service-card">
+            <div class="service-icon-box">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3 class="service-title">Figma-to-Code & Speed QA</h3>
+            <p class="service-description">
+              Seamlessly converting design files (Figma, PSD, XD) into clean, SEO-optimized web markup with 90+ Google PageSpeed score and cross-browser testing.
+            </p>
+            <ul class="service-tags">
+              <li class="service-tag">Figma to HTML</li>
+              <li class="service-tag">Speed Audit</li>
+              <li class="service-tag">Cross-Browser</li>
+              <li class="service-tag">SEO Friendly</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Skills & Technical Expertise Section
+         ========================================================================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge-tag">Technical Competencies</span>
+          <h2 class="section-title">My Toolkit & <span class="gradient-text">Skill Proficiency</span></h2>
+          <p class="section-subtitle">
+            A comprehensive overview of the design programs, frontend technologies, and content management platforms I work with daily.
+          </p>
+        </div>
+
+        <div class="skills-container">
+          <!-- Skill Category 1: Design & UI/UX -->
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="skill-category-icon">🎨</div>
+              <h3 class="skill-category-title">UI/UX & Visual Design</h3>
+            </div>
+
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Figma (Components, Auto-Layout & Prototypes)</span>
+                  <span class="skill-percentage">95%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-width="95%" style="width: 0%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">User Flow & Wireframing</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-width="90%" style="width: 0%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Design Systems & Style Guides</span>
+                  <span class="skill-percentage">92%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-width="92%" style="width: 0%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Adobe Creative Suite (XD, Photoshop, Illustrator)</span>
+                  <span class="skill-percentage">88%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-width="88%" style="width: 0%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Category 2: Frontend & WordPress -->
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="skill-category-icon">⚡</div>
+              <h3 class="skill-category-title">Frontend & CMS Development</h3>
+            </div>
+
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">HTML5, Semantic Markup & Responsive CSS3</span>
+                  <span class="skill-percentage">96%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-width="96%" style="width: 0%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">WordPress (Custom Themes, Elementor, ACF)</span>
+                  <span class="skill-percentage">94%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-width="94%" style="width: 0%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">jQuery & Modern JavaScript (DOM, Ajax, Events)</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-width="90%" style="width: 0%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">WooCommerce & E-Commerce Integration</span>
+                  <span class="skill-percentage">88%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-width="88%" style="width: 0%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Featured Portfolio Works Section
+         ========================================================================== -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge-tag">Recent Case Studies</span>
+          <h2 class="section-title">Selected Works & <span class="gradient-text">Client Projects</span></h2>
+          <p class="section-subtitle">
+            Click on any project card to view an interactive case study with deliverables, technical architecture, and impact.
+          </p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="portfolio-filters">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="uiux">UI/UX Design</button>
+          <button class="filter-btn" data-filter="wordpress">WordPress & Woo</button>
+          <button class="filter-btn" data-filter="frontend">Frontend & jQuery</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="portfolio-grid" id="portfolio-grid">
+
+          <!-- Project 1: CloudMetrics SaaS UI/UX -->
+          <article class="project-card" data-category="uiux frontend" data-id="saas">
+            <div class="project-thumbnail">
+              <img src="assets/images/project-saas.jpg" alt="CloudMetrics SaaS Dashboard" class="project-img">
+              <div class="project-overlay">
+                <span class="project-view-btn">
+                  <span>View Case Study</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">UI/UX Design</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">CloudMetrics — SaaS Analytics Platform</h3>
+              <p class="project-excerpt">
+                Comprehensive dark-mode dashboard UI/UX with interactive real-time data charts, glassmorphism side navigation, and modular design system.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag">Figma</span>
+                <span class="tech-tag">Design System</span>
+                <span class="tech-tag">UI/UX</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Aeterna Luxury WordPress -->
+          <article class="project-card" data-category="wordpress frontend" data-id="wordpress">
+            <div class="project-thumbnail">
+              <img src="assets/images/project-wordpress.jpg" alt="Aeterna Luxury Store" class="project-img">
+              <div class="project-overlay">
+                <span class="project-view-btn">
+                  <span>View Case Study</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">WordPress & WooCommerce</span>
+                <span class="project-year">2025 - 2026</span>
+              </div>
+              <h3 class="project-title">Aeterna Luxury — Fashion Boutique Store</h3>
+              <p class="project-excerpt">
+                Custom WordPress theme with WooCommerce engine, custom product filters, seamless checkout, and 98 PageSpeed score.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag">WordPress</span>
+                <span class="tech-tag">WooCommerce</span>
+                <span class="tech-tag">PHP / ACF</span>
+                <span class="tech-tag">jQuery</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: NeonPulse Studio Creative Web -->
+          <article class="project-card" data-category="uiux frontend" data-id="agency">
+            <div class="project-thumbnail">
+              <img src="assets/images/project-agency.jpg" alt="NeonPulse Studio Agency" class="project-img">
+              <div class="project-overlay">
+                <span class="project-view-btn">
+                  <span>View Case Study</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">Web Design & Interactive</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">NeonPulse — Creative Digital Agency</h3>
+              <p class="project-excerpt">
+                Futuristic creative agency website with bold neon gradient typography, responsive grid layouts, and custom jQuery micro-interactions.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag">HTML5 / SCSS</span>
+                <span class="tech-tag">jQuery</span>
+                <span class="tech-tag">Responsive</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Design Process Section
+         ========================================================================== -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge-tag">How I Work</span>
+          <h2 class="section-title">A Streamlined, <span class="gradient-text">Results-Driven</span> Process</h2>
+          <p class="section-subtitle">
+            From rough vision to a polished, live digital experience that exceeds client expectations.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <!-- Step 1 -->
+          <div class="process-card">
+            <div class="process-step-num">01</div>
+            <h3 class="process-card-title">Discovery & Strategy</h3>
+            <p class="process-card-desc">
+              Analyzing target audiences, competitor landscape, business objectives, and technical requirements before sketching ideas.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="process-card">
+            <div class="process-step-num">02</div>
+            <h3 class="process-card-title">Wireframing & UI</h3>
+            <p class="process-card-desc">
+              Creating structured wireframes and high-fidelity prototypes in Figma with clear visual hierarchy and design systems.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="process-card">
+            <div class="process-step-num">03</div>
+            <h3 class="process-card-title">Development & Code</h3>
+            <p class="process-card-desc">
+              Transforming designs into clean, responsive HTML/CSS markup or custom WordPress theme with modular Gutenberg blocks and jQuery.
+            </p>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="process-card">
+            <div class="process-step-num">04</div>
+            <h3 class="process-card-title">QA, Speed & Launch</h3>
+            <p class="process-card-desc">
+              Thorough cross-browser testing, mobile responsiveness audit, speed optimization, and seamless deployment to your live server.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Testimonials Section
+         ========================================================================== -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge-tag">Client Feedback</span>
+          <h2 class="section-title">What Clients Say About <br><span class="gradient-text">Working With Me</span></h2>
+          <p class="section-subtitle">
+            Real feedback from startup founders, agency leads, and business owners.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">
+              "Mehul took our rough ideas and turned them into a stunning, user-friendly Figma UI that our development team implemented effortlessly. His attention to detail in UX is remarkable."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">RK</div>
+              <div>
+                <div class="author-name">Rohit Kapoor</div>
+                <div class="author-role">Founder, SaaSTrail Technologies</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">
+              "Mehul developed our custom WordPress store from scratch. It loads blazingly fast, looks premium on mobile, and our conversion rate jumped by 32% in the first two months!"
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">AS</div>
+              <div>
+                <div class="author-name">Ananya Sharma</div>
+                <div class="author-role">Marketing Director, Aeterna Apparel</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">
+              "Great communicator, punctual with deadlines, and writes clean, maintainable jQuery and CSS code. Mehul is our go-to web designer for all key client projects."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">DM</div>
+              <div>
+                <div class="author-name">David Miller</div>
+                <div class="author-role">Creative Lead, Pulse Media London</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Contact & Project Planner Section
+         ========================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge-tag">Let's Connect</span>
+          <h2 class="section-title">Have A Project In Mind? <br><span class="gradient-text">Let's Build It Together</span></h2>
+          <p class="section-subtitle">
+            Fill out the project planner below or reach out directly for a free consultation and project estimate.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Column -->
+          <div class="contact-info-card">
+            <h3 class="contact-info-title">Get in Touch</h3>
+            <p class="contact-info-desc">
+              I’m currently accepting new freelance projects, remote contracts, and design consultations. Whether you need a fresh UI/UX revamp or a full WordPress build, I'm here to help.
+            </p>
+
+            <div class="contact-channels">
+              <!-- Email Card -->
+              <a href="mailto:hello@mehulstudio.com" class="channel-item" id="contact-email-link">
+                <div class="channel-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div class="channel-details">
+                  <span class="channel-label">Email Studio</span>
+                  <span class="channel-value">hello@mehulstudio.com</span>
+                </div>
+              </a>
+
+              <!-- Phone / WhatsApp -->
+              <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="channel-item" id="contact-whatsapp-link">
+                <div class="channel-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div class="channel-details">
+                  <span class="channel-label">Direct Contact / WhatsApp</span>
+                  <span class="channel-value">+91 (Inquire for Direct Line)</span>
+                </div>
+              </a>
+
+              <!-- Location -->
+              <div class="channel-item">
+                <div class="channel-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div class="channel-details">
+                  <span class="channel-label">Location</span>
+                  <span class="channel-value">India (Available Worldwide Remote)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div style="margin-top: 30px;">
+              <div style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px; font-weight: 600; text-transform: uppercase;">Follow & Connect</div>
+              <div class="social-links">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                </a>
+                <a href="https://behance.net" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Behance">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.297-2.029 3-4.992 3-3.708 0-6.234-2.502-6.234-6.284 0-3.958 2.651-6.466 6.307-6.466 3.655 0 5.867 2.449 5.867 6.175 0 .524-.047 1.053-.131 1.485h-8.835c.162 1.777 1.54 2.875 3.328 2.875 1.401 0 2.457-.65 2.871-1.428l1.819.643zm-7.989-4.225h5.705c-.131-1.517-1.196-2.545-2.748-2.545-1.636 0-2.791 1.066-2.957 2.545zm-10.737 4.225h-5v-14h5.45c2.951 0 4.55 1.432 4.55 3.682 0 1.402-.75 2.582-2.039 3.149 1.579.52 2.539 1.879 2.539 3.627 0 2.378-1.776 3.542-4.5 3.542zm-2.083-8.498h2.083c1.458 0 2.222-.647 2.222-1.782 0-1.127-.764-1.72-2.222-1.72h-2.083v3.502zm0 5.498h2.292c1.558 0 2.408-.737 2.408-1.99 0-1.262-.85-2.008-2.408-2.008h-2.292v3.998z"/></svg>
+                </a>
+                <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Dribbble">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm10.163 10.969c-.31-.059-2.797-.521-5.549-.227.185-.494.359-1.004.516-1.528 2.223-.746 4.673-.424 5.033-.376v2.131zm-1.442-4.321c-.426-.062-2.449-.315-4.492.359-.809-1.503-1.764-2.96-2.775-4.184 3.097.64 5.679 2.115 7.267 3.825zm-9.721-4.577c1.037 1.258 1.996 2.748 2.809 4.28-2.616.839-5.748 1.139-8.473 1.163 1.169-2.585 3.197-4.664 5.664-5.443zm-7.054 7.647c.218 0 .438-.002.66-.005 2.502-.036 5.485-.357 8.012-1.189-.164.55-.347 1.085-.544 1.603-4.398 1.488-8.257 4.288-8.455 4.435-.558-1.464-.876-3.056-.876-4.721 0-.041.001-.082.003-.123zm1.611 6.818c.277-.184 3.655-2.607 7.771-3.953 1.18 3.178 1.777 6.442 1.895 7.151-3.799-.086-7.065-1.554-9.666-3.198zm11.393 3.109c-.114-.653-.687-3.743-1.802-6.77 2.529-.333 4.887.059 5.176.113-.421 2.667-1.849 4.966-3.374 6.657z"/></svg>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Quick copy action -->
+            <div style="margin-top: 24px;">
+              <button class="btn btn-secondary btn-sm" id="copy-email-btn" style="width: 100%;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                <span>Copy Email Address</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Interactive Project Planner Form -->
+          <div class="contact-form-card">
+            <div class="form-header">
+              <h3 class="form-header-title">Send a Project Inquiry</h3>
+              <p class="form-header-sub">Select what you need help with and share your requirements.</p>
+            </div>
+
+            <form id="contact-form">
+              <!-- Project Type Selection Chips -->
+              <div class="project-type-selection">
+                <span class="type-label">Select Project Needs:</span>
+                <div class="type-chips">
+                  <span class="type-chip selected">UI/UX Design</span>
+                  <span class="type-chip">Custom WordPress</span>
+                  <span class="type-chip">WooCommerce Store</span>
+                  <span class="type-chip">Figma to HTML/CSS</span>
+                  <span class="type-chip">Website Redesign</span>
+                  <span class="type-chip">jQuery / Interactivity</span>
+                </div>
+              </div>
+
+              <!-- Name & Email Inputs -->
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="client-name" class="form-label">Your Name *</label>
+                  <input type="text" id="client-name" class="form-input" placeholder="e.g. John Doe" required>
+                </div>
+                <div class="form-group">
+                  <label for="client-email" class="form-label">Your Email *</label>
+                  <input type="email" id="client-email" class="form-input" placeholder="e.g. john@company.com" required>
+                </div>
+              </div>
+
+              <!-- Timeline & Budget -->
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="project-timeline" class="form-label">Desired Timeline</label>
+                  <input type="text" id="project-timeline" class="form-input" placeholder="e.g. 2-4 Weeks / Urgent">
+                </div>
+                <div class="form-group">
+                  <label for="project-budget" class="form-label">Estimated Budget</label>
+                  <input type="text" id="project-budget" class="form-input" placeholder="e.g. $1k - $3k / Open">
+                </div>
+              </div>
+
+              <!-- Message Textarea -->
+              <div class="form-group">
+                <label for="client-message" class="form-label">Project Details / Goals *</label>
+                <textarea id="client-message" class="form-textarea" placeholder="Tell me about your brand, what pages you need, any existing design links or references..." required></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="btn btn-primary" id="form-submit-btn" style="width: 100%;">
+                <span>Send Message & Inquire</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+       Project Details Modal Lightbox
+       ========================================================================== -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close modal">✕</button>
+      <img src="assets/images/project-saas.jpg" alt="Project Preview" class="modal-img" id="modal-img">
+      <div class="modal-body">
+        <div class="modal-meta-row">
+          <span class="project-category" id="modal-category">UI/UX Design</span>
+          <span class="project-year" id="modal-year">2026</span>
+        </div>
+        <h3 class="modal-title" id="modal-title">Project Title</h3>
+        <p class="modal-desc" id="modal-desc">Project comprehensive description goes here.</p>
+        
+        <div class="modal-highlights">
+          <div class="modal-highlights-title">Key Deliverables & Outcomes:</div>
+          <ul class="modal-highlights-list" id="modal-highlights">
+            <!-- Populated via JS -->
+          </ul>
+        </div>
+
+        <div style="margin-top: 20px;">
+          <div style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px; font-weight: 600; text-transform: uppercase;">Technologies & Skills Used</div>
+          <div class="project-tech-tags" id="modal-tech">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notice" id="toast-notice" role="alert">
+    <span id="toast-icon">✓</span>
+    <span id="toast-text">Notification message here.</span>
+  </div>
+
+  <!-- ==========================================================================
+       Site Footer
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="brand-logo">
+            <div class="brand-badge">MS</div>
+            <span>mehulstudio<span style="color: var(--accent-secondary);">.</span></span>
+          </a>
+          <p>Senior Web Designer, UI/UX Specialist & WordPress Developer. Crafting high-converting digital products and modern responsive websites.</p>
+        </div>
+
+        <div>
+          <a href="#contact" class="btn btn-primary btn-sm">Start a Conversation</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          © 2026 mehulstudio by Mehul Kothari. Designed & Coded with passion. All rights reserved.
+        </div>
+        <div>
+          <a href="#hero" class="back-to-top" id="back-to-top">
+            <span>Back to top</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"></polyline></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
